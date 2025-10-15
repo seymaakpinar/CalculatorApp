@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculatorApp.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- Renkler -->
+            <Color x:Key="Primary">#512BD4</Color>
+            <Color x:Key="Secondary">#DFD8F7</Color>
+            <Color x:Key="Tertiary">#2B0B98</Color>
+            <Color x:Key="White">White</Color>
+            <Color x:Key="Black">Black</Color>
+            <Color x:Key="Gray100">#E1E1E1</Color>
+            <Color x:Key="Gray200">#C8C8C8</Color>
+            <Color x:Key="Gray300">#ACACAC</Color>
+            <Color x:Key="Gray400">#919191</Color>
+            <Color x:Key="Gray500">#6E6E6E</Color>
+            <Color x:Key="Gray600">#404040</Color>
+            <Color x:Key="Gray900">#212121</Color>
+            <Color x:Key="Gray950">#141414</Color>
+
+            <!-- Calculator Renkleri -->
+            <Color x:Key="DisplayBackground">#F5F5F5</Color>
+            <Color x:Key="NumberButtonBg">#FFFFFF</Color>
+            <Color x:Key="OperatorButtonBg">#FFA500</Color>
+            <Color x:Key="FunctionButtonBg">#E0E0E0</Color>
+            <Color x:Key="ButtonBorder">#CCCCCC</Color>
+
+            <!-- Stiller -->
+            <Style x:Key="NumberButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource NumberButtonBg}" />
+                <Setter Property="TextColor" Value="{StaticResource Black}" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="BorderColor" Value="{StaticResource ButtonBorder}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="5" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="Margin" Value="2" />
+            </Style>
+
+            <Style x:Key="OperatorButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource OperatorButtonBg}" />
+                <Setter Property="TextColor" Value="{StaticResource White}" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="BorderColor" Value="{StaticResource ButtonBorder}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="5" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="Margin" Value="2" />
+            </Style>
+
+            <Style x:Key="FunctionButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource FunctionButtonBg}" />
+                <Setter Property="TextColor" Value="{StaticResource Black}" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="BorderColor" Value="{StaticResource ButtonBorder}" />
+                <Setter Property="BorderWidth" Value="1" />
+                <Setter Property="CornerRadius" Value="5" />
+                <Setter Property="Padding" Value="0" />
+                <Setter Property="Margin" Value="2" />
+            </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

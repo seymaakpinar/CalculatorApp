@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="CalculatorApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:CalculatorApp.Views"
+    Shell.FlyoutBehavior="Flyout"
+    FlyoutBackgroundColor="Blue"
+    FlyoutWidth="270">
+
+    <!-- Flyout Header -->
+    <Shell.FlyoutHeader>
+        <Grid HeightRequest="60" BackgroundColor="Blue" Padding="20,15">
+            <Label Text="HESAP MAKİNESİ" 
+                   FontSize="20" 
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   VerticalOptions="Center"/>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <!-- Calculator Section -->
+    <FlyoutItem Title="Calculator" FlyoutDisplayOptions="AsMultipleItems">
+        <ShellContent
+            Title="Standard"
+            Icon="calculator.png"
+            Route="StandardCalculatorPage"
+            ContentTemplate="{DataTemplate local:StandardCalculatorPage}" />
+
+        <ShellContent
+            Title="Scientific"
+            Icon="scientific.png"
+            Route="ScientificCalculatorPage"
+            ContentTemplate="{DataTemplate local:ScientificCalculatorPage}" />
+
+        <ShellContent
+            Title="Graphing"
+            Icon="graphing.png"
+            Route="GraphingPage"
+            ContentTemplate="{DataTemplate local:GraphingPage}" />
+
+        <ShellContent
+            Title="Programmer"
+            Icon="programmer.png"
+            Route="ProgrammerPage"
+            ContentTemplate="{DataTemplate local:ProgrammerPage}" />
+
+        <ShellContent
+            Title="Date calculation"
+            Icon="date.png"
+            Route="DateCalculationPage"
+            ContentTemplate="{DataTemplate local:DateCalculationPage}" />
+    </FlyoutItem>
+
+    <!-- Converter Section -->
+    <FlyoutItem Title="Converter" FlyoutDisplayOptions="AsMultipleItems">
+        <ShellContent
+            Title="Currency"
+            Icon="currency.png"
+            Route="CurrencyConverterPage"
+            ContentTemplate="{DataTemplate local:CurrencyConverterPage}" />
+
+        <ShellContent
+            Title="Volume"
+            Icon="volume.png"
+            Route="VolumeConverterPage"
+            ContentTemplate="{DataTemplate local:VolumeConverterPage}" />
+    </FlyoutItem>
+
+    <!-- Settings -->
+    <MenuItem 
+        Text="Settings" 
+        IconImageSource="settings.png"
+        Clicked="OnSettingsClicked" />
+
+</Shell>
